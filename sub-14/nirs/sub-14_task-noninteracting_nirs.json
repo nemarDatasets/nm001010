@@ -1,0 +1,10 @@
+{
+  "TaskName": "noninteracting",
+  "SamplingFrequency": 5.42535,
+  "NIRSChannelCount": 78,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 18.2477,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx"
+}

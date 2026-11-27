@@ -1,0 +1,10 @@
+{
+  "TaskName": "interacting",
+  "SamplingFrequency": 5.08626,
+  "NIRSChannelCount": 74,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 16.1219,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx"
+}

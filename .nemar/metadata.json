@@ -1,0 +1,73 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Original Dataset Authors (see SourceDatasets)": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/874rw",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.31234/osf.io/qydmj_v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001010",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001010",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.isci.2026.116287",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Neural selectivity for social interactions in the infant brain",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "51.98 MB (164 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating neural selectivity for social interactions in the infant brain. The recordings accompany the study 'Neural selectivity for social interactions in the infant brain' (Mello et al., iScience 2026), which examines how the developing brain responds to social interaction stimuli. Data were collected under ethics approval from CPP Sud-Est II (protocol 2023-A00545-40) in accordance with the Declaration of Helsinki. The dataset comprises SNIRF recordings with accompanying BIDS metadata and is released under a CC-BY-4.0 license.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "brain development"
+    },
+    {
+      "term": "neural selectivity"
+    }
+  ],
+  "source_hash": "fa5a0f5ae59178ffa001442eeec54a9c15a021e70f4b7c2b44d696a4be44bc03"
+}

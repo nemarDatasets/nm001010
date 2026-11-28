@@ -5,7 +5,10 @@
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Manuel Mello",
+    "Emilie Serraille",
+    "Jean-Rémy Hochmann",
+    "Liuba Papeo"
   ],
   "EthicsApprovals": [
     "Experiments were carried out in accordance with the Declaration of Helsinki (World Medical Association, 2013), and approved by the local ethics committee (CPP Sud-Est II, protocol number: 2023-A00545-40). (europepmc:PMC13264107 (title-matched doi:10.1016/j.isci.2026.116287))"

@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural selectivity for social interactions in the infant brain",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants, collected to investigate neural selectivity for social interactions in the developing brain. It is organized in BIDS format and released under CC-BY-4.0. The data accompany a journal article and preprint of the same title.",
+  "description": "A derivative fNIRS dataset of trial-averaged hemodynamic responses (HbO and HbR concentration changes) from 61 infants viewing interacting, non-interacting and single-person stimuli. It supports investigation of neural selectivity for social interactions in the infant brain. Data are converted to SNIRF with BIDS sidecars from the original authors' MNE-Python Evoked objects, without further processing.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Manuel Mello": {
@@ -29,10 +29,13 @@
       "term": "social interaction"
     },
     {
-      "term": "social cognition"
+      "term": "hemodynamic response"
     },
     {
-      "term": "brain development"
+      "term": "social perception"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -76,5 +79,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "101a8209306d5c88a5f9a43c93041a16c0c1c19fc11050b2a23f3f4307cbffec"
+  "methods_description": "Per-participant, per-condition trial averages (MNE-Python Evoked objects) from the original authors were converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied. Sidecars declare epoched recordings with the averaged-window length as EpochLength.",
+  "source_hash": "22d7dea77d3b5a448466d92bf146bbf5db47dbfdf59fd6683cc5ff43021191cb"
 }

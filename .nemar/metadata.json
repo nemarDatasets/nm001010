@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural selectivity for social interactions in the infant brain",
-  "description": "A derivative fNIRS dataset of trial-averaged hemodynamic responses (HbO and HbR concentration changes) from 61 infants viewing interacting, non-interacting and single-person stimuli. It supports investigation of neural selectivity for social interactions in the infant brain. Data are converted to SNIRF with BIDS sidecars from the original authors' MNE-Python Evoked objects, without further processing.",
+  "description": "This derivative dataset provides trial-averaged functional near-infrared spectroscopy (fNIRS) responses from 61 infant participants viewing interacting, noninteracting, and single-agent conditions, used to study neural selectivity for social interactions in the infant brain. Each file holds one participant's averaged HbO and HbR concentration changes per channel for one condition, converted to SNIRF with BIDS sidecars from the original authors' MNE-Python Evoked objects. Raw continuous recordings are not included.",
+  "methods_description": "Per-participant, per-condition trial averages were stored by the original authors as MNE-Python Evoked objects and converted to SNIRF (processed data type 99999) with BIDS sidecars, without additional filtering, averaging, baseline correction or rescaling. Sidecars declare epoched recordings with the epoch length equal to the averaged response.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,10 +33,12 @@
       "term": "hemodynamic response"
     },
     {
-      "term": "social perception"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "SNIRF"
+      "term": "social perception"
     }
   ],
   "related_identifiers": [
@@ -79,6 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Per-participant, per-condition trial averages (MNE-Python Evoked objects) from the original authors were converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied. Sidecars declare epoched recordings with the averaged-window length as EpochLength.",
-  "source_hash": "22d7dea77d3b5a448466d92bf146bbf5db47dbfdf59fd6683cc5ff43021191cb"
+  "source_hash": "52d1199f59f3a0eee891f752b9338762936afa9a337860e8da7a4897a9eb4e75"
 }

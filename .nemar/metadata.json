@@ -1,9 +1,40 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Neural selectivity for social interactions in the infant brain",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from infants, collected to investigate neural selectivity for social interactions in the developing brain. It is organized in BIDS format and released under CC-BY-4.0. The data accompany a journal article and preprint of the same title.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Manuel Mello": {
+      "orcid": "0000-0002-4843-1817"
+    },
+    "Emilie Serraille": {},
+    "Jean-Rémy Hochmann": {
+      "orcid": "0000-0002-4613-1378"
+    },
+    "Liuba Papeo": {
+      "orcid": "0000-0003-3056-8679"
+    }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "social interaction"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "brain development"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/874rw",
@@ -31,14 +62,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Neural selectivity for social interactions in the infant brain",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "51.98 MB (164 files)"
   ],
@@ -48,26 +76,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset investigating neural selectivity for social interactions in the infant brain. The recordings accompany the study 'Neural selectivity for social interactions in the infant brain' (Mello et al., iScience 2026), which examines how the developing brain responds to social interaction stimuli. Data were collected under ethics approval from CPP Sud-Est II (protocol 2023-A00545-40) in accordance with the Declaration of Helsinki. The dataset comprises SNIRF recordings with accompanying BIDS metadata and is released under a CC-BY-4.0 license.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "social interaction"
-    },
-    {
-      "term": "social cognition"
-    },
-    {
-      "term": "brain development"
-    },
-    {
-      "term": "neural selectivity"
-    }
-  ],
-  "source_hash": "fa5a0f5ae59178ffa001442eeec54a9c15a021e70f4b7c2b44d696a4be44bc03"
+  "source_hash": "101a8209306d5c88a5f9a43c93041a16c0c1c19fc11050b2a23f3f4307cbffec"
 }

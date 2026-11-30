@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural selectivity for social interactions in the infant brain",
-  "description": "This derivative dataset provides trial-averaged functional near-infrared spectroscopy (fNIRS) responses from 61 infant participants viewing interacting, noninteracting, and single-agent conditions, used to study neural selectivity for social interactions in the infant brain. Each file holds one participant's averaged HbO and HbR concentration changes per channel for one condition, converted to SNIRF with BIDS sidecars from the original authors' MNE-Python Evoked objects. Raw continuous recordings are not included.",
-  "methods_description": "Per-participant, per-condition trial averages were stored by the original authors as MNE-Python Evoked objects and converted to SNIRF (processed data type 99999) with BIDS sidecars, without additional filtering, averaging, baseline correction or rescaling. Sidecars declare epoched recordings with the epoch length equal to the averaged response.",
+  "description": "A derivative fNIRS dataset of trial-averaged hemoglobin (HbO and HbR) concentration responses from 61 infants viewing interacting, non-interacting, and single-agent stimuli. It supports investigation of neural selectivity for social interactions in the infant brain. Averaged responses originally stored as MNE-Python Evoked objects were converted to SNIRF with BIDS sidecars, without further processing.",
+  "methods_description": "Per-participant, per-condition trial averages (HbO and HbR concentration changes per channel) were exported by the original authors as MNE-Python Evoked objects and converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,15 +30,15 @@
       "term": "social interaction"
     },
     {
+      "term": "social perception"
+    },
+    {
       "term": "hemodynamic response"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Infant",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "social perception"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     }
   ],
   "related_identifiers": [
@@ -50,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/qydmj_v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001010",
@@ -74,13 +74,14 @@
     "nirs"
   ],
   "sizes": [
-    "51.98 MB (164 files)"
+    "104 MB (327 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "52d1199f59f3a0eee891f752b9338762936afa9a337860e8da7a4897a9eb4e75"
+  "source_hash": "e83470c14ecd3e668d4861143b0f0fbe2dc69c2a19006f8e45cf7037a3c1d9d1"
 }

@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural selectivity for social interactions in the infant brain",
-  "description": "Derivative fNIRS dataset of trial-averaged hemoglobin concentration responses (HbO and HbR) from 61 infant participants viewing interacting, non-interacting, and single-person stimuli. The interacting and non-interacting conditions are available for all 61 participants; the single-person condition is available for only 41 of them. It supports investigation of neural selectivity for social interactions in the infant brain. Data are converted from the original authors' MNE-Python Evoked objects to SNIRF with BIDS sidecars, without additional processing.",
-  "methods_description": "Per-participant, per-condition trial averages (MNE-Python Evoked objects) were exported by the original authors and converted to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling was applied during conversion. Files are epoched averaged responses of about 16-18 s at roughly 5 Hz sampling.",
+  "description": "This derivative dataset contains trial-averaged functional near-infrared spectroscopy (fNIRS) responses from 61 infants viewing social interactions, non-interacting agents, and single agents. Each file holds one participant's averaged HbO and HbR concentration changes per channel for one condition, converted to SNIRF with BIDS sidecars from the authors' MNE-Python Evoked objects. The data support investigation of neural selectivity for social interactions in the infant brain.",
+  "methods_description": "Per-participant, per-condition trial averages were stored by the original authors as MNE-Python Evoked objects. They were converted to SNIRF (processed data type 99999) with BIDS sidecars, with no filtering, averaging, baseline correction or rescaling applied during conversion. Averaged responses are about 16-18 s long, sampled at roughly 5.1-5.4 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,13 +30,15 @@
       "term": "social interaction"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemodynamic response"
     },
     {
       "term": "social cognition"
     },
     {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -48,7 +50,7 @@
     {
       "identifier": "10.31234/osf.io/qydmj_v1",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001010",
@@ -81,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "68d3bce34aad6bedde32445347004c53fedc38e32a0f8384572a368c832bc4fa"
+  "source_hash": "9c9717fb456b578e1bb8d78e401ab8df5280dcabc4bb1112ca40b1d98b33c9a0"
 }

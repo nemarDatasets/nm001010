@@ -3,11 +3,11 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.1.1",
+  "Version": "1.1.2",
   "Authors": [
     "Manuel Mello",
     "Emilie Serraille",
-    "Jean-Rémy Hochmann",
+    "Jean-R\u00e9my Hochmann",
     "Liuba Papeo"
   ],
   "EthicsApprovals": [

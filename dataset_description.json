@@ -20,7 +20,8 @@
   "SourceDatasets": [
     {
       "URL": "https://osf.io/874rw/",
-      "DOI": "doi:10.17605/osf.io/874rw"
+      "DOI": "10.17605/osf.io/874rw",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
